@@ -9,6 +9,7 @@ A small round robot wakes up in a flat it has never seen. It has wheels and a la
 |---|---|---|
 | 1 | this folder | the big picture: laser, map, wheels, matching, exploring |
 | 2 | [`part2_draw_the_map`](part2_draw_the_map) | the map from an empty file, six broken maps, three puzzles |
+| 3 | [`part3_find_me`](part3_find_me) | where am I on my own map? Scan matching, and the hallway where it gets lost |
 
 ## Start
 ```bash
