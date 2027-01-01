@@ -12,6 +12,7 @@ A small round robot wakes up in a flat it has never seen. It has wheels and a la
 | 3 | [`part3_find_me`](part3_find_me) | where am I on my own map? Scan matching, and the hallway where it gets lost |
 | 4 | [`part4_mix`](part4_mix) | how sure is the laser, in every direction? Laser and wheels mixed by a Kalman filter |
 | 5 | [`part5_loop`](part5_loop) | "I know this place!" Loop closure: the robot repairs its whole map, backwards |
+| 6 | [`part6_slam_toolbox`](part6_slam_toolbox) | the same recordings in ROS 2: slam_toolbox, its settings, two errors, and one number that repairs the hallway |
 
 ## Start
 ```bash
