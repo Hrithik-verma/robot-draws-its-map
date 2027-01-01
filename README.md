@@ -4,6 +4,12 @@ A small round robot wakes up in a flat it has never seen. It has wheels and a la
 
 ![Left the real flat, right what the robot knows](media/map.gif)
 
+## The series
+| Part | Folder | What it explains |
+|---|---|---|
+| 1 | this folder | the big picture: laser, map, wheels, matching, exploring |
+| 2 | [`part2_draw_the_map`](part2_draw_the_map) | the map from an empty file, six broken maps, three puzzles |
+
 ## Start
 ```bash
 pip install mujoco numpy pillow
