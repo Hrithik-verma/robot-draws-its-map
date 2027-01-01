@@ -1,0 +1,6 @@
+__pycache__/
+map.png
+house.xml
+MUJOCO_LOG.TXT
+room/*
+!room/floor.png
