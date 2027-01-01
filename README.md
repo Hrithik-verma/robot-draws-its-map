@@ -11,6 +11,7 @@ A small round robot wakes up in a flat it has never seen. It has wheels and a la
 | 2 | [`part2_draw_the_map`](part2_draw_the_map) | the map from an empty file, six broken maps, three puzzles |
 | 3 | [`part3_find_me`](part3_find_me) | where am I on my own map? Scan matching, and the hallway where it gets lost |
 | 4 | [`part4_mix`](part4_mix) | how sure is the laser, in every direction? Laser and wheels mixed by a Kalman filter |
+| 5 | [`part5_loop`](part5_loop) | "I know this place!" Loop closure: the robot repairs its whole map, backwards |
 
 ## Start
 ```bash
